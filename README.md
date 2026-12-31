@@ -1,6 +1,6 @@
-# dd_extract — High School DxD (3DS) asset extractor
+# High School DxD (3DS) asset extractor
 
-Asset extractor for **High School DxD** on Nintendo 3DS (Kadokawa Games, 2013, Japan only).
+Asset extractor for **High School DxD** on Nintendo 3DS (ハイスクールD×D, Kadokawa Games, 2013, Japan only).
 
 It only handles the formats that **no existing tool can open**. Everything else in the RomFS can already be read with the usual tools (see below).
 
